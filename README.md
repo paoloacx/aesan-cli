@@ -130,3 +130,7 @@ Probado el 28 de noviembre de 2026 contra la web real de la AESAN:
 - Salida de texto y JSON.
 
 Estas pruebas comprueban esas consultas y la estructura actual de la web. No garantizan que todas las alertas pasadas o futuras tengan el mismo formato.
+
+## Comprobación ampliada (28 de noviembre de 2026)
+
+Probadas en Linux las 10 páginas del buscador y sus 190 alertas. El texto completo extraído coincide, sin contar espacios de presentación, con una segunda extracción HTML independiente. Comprobados filtros combinados, JSON, salida sin coincidencias, estado local y fallos de red simulados. El archivo local de estado usa UTF-8 explícitamente. No se han ejecutado pruebas en macOS ni Windows. No es una garantía de que la web no cambie ni de ausencia de errores.
