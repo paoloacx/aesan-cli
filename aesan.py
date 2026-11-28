@@ -107,7 +107,7 @@ def save_state(path, state):
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, name = tempfile.mkstemp(dir=path.parent, prefix='.vistas-')
     try:
-        with os.fdopen(fd, 'w') as f: json.dump(state, f, ensure_ascii=False, indent=2)
+        with os.fdopen(fd, 'w', encoding='utf-8') as f: json.dump(state, f, ensure_ascii=False, indent=2)
         os.replace(name, path)
     finally:
         if os.path.exists(name): os.unlink(name)
@@ -126,7 +126,7 @@ def main():
     if a.limite is None: a.limite = 20 * a.paginas
     if a.paginas < 1 or a.limite < 1: ap.error('--paginas y --limite deben ser positivos')
     try:
-        state = json.loads(a.estado.read_text()) if a.nuevas and a.estado.exists() else {}
+        state = json.loads(a.estado.read_text(encoding='utf-8')) if a.nuevas and a.estado.exists() else {}
         if not isinstance(state, dict): raise ValueError('Estado local inválido')
         urls = []
         for page in range(1, a.paginas + 1):
