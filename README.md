@@ -134,3 +134,7 @@ Estas pruebas comprueban esas consultas y la estructura actual de la web. No gar
 ## Comprobación ampliada (28 de noviembre de 2026)
 
 Probadas en Linux las 10 páginas del buscador y sus 190 alertas. El texto completo extraído coincide, sin contar espacios de presentación, con una segunda extracción HTML independiente. Comprobados filtros combinados, JSON, salida sin coincidencias, estado local y fallos de red simulados. El archivo local de estado usa UTF-8 explícitamente. No se han ejecutado pruebas en macOS ni Windows. No es una garantía de que la web no cambie ni de ausencia de errores.
+
+## Licencia
+
+MIT. Puedes usar, copiar, modificar y redistribuir el código; solo tienes que conservar el aviso de copyright que va en [LICENSE](LICENSE).
